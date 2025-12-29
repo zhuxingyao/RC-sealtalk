@@ -1,0 +1,25 @@
+{
+  "name": "sealtalk-web",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --mode dev",
+    "build": "vue-tsc && vite build --mode prod",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@rongcloud/engine": "^5.12.4",
+    "@rongcloud/global-im-uikit": "^1.0.1",
+    "@rongcloud/imlib-next": "^5.12.4",
+    "vue": "^3.4.15",
+    "vue-router": "^4.3.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.3",
+    "sass": "^1.71.0",
+    "typescript": "^5.2.2",
+    "vite": "^5.1.0",
+    "vue-tsc": "^1.8.27"
+  }
+}
